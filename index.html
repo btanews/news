@@ -1,13 +1,88 @@
 <!DOCTYPE html>
-<html lang="te"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0C2D57"><title>హోమ్ | బహుజన టీచర్స్ అసోసియేషన్</title>
-<link rel="stylesheet" href="style.css">
-<script src="common.js" defer></script>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0C2D57">
+  <title>హోమ్ | బహుజన టీచర్స్ అసోసియేషన్</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer></script>
+  <style>
+    /* President and General Secretary name cards */
+    .bta-leadership {
+      background: linear-gradient(180deg, #E4F2FC, #F4FAFE);
+      border-bottom: 1px solid #C7DFEF;
+      padding: clamp(12px, 2vw, 22px) 16px;
+      font-family: "Anek Telugu", "Noto Sans Telugu", sans-serif;
+    }
+    .bta-leadership-grid {
+      max-width: 850px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(12px, 2vw, 24px);
+    }
+    .bta-officer {
+      min-width: 0;
+      background: #fff;
+      border: 1px solid #B6D5EA;
+      border-top: 4px solid #0C2D57;
+      border-radius: 13px;
+      text-align: center;
+      padding: clamp(14px, 2.4vw, 23px) 14px;
+      box-shadow: 0 4px 13px rgba(12, 45, 87, .08);
+    }
+    .bta-officer-role {
+      color: #0C2D57;
+      font-size: clamp(18px, 2.4vw, 23px);
+      font-weight: 800;
+      line-height: 1.3;
+      margin: 0;
+    }
+    .bta-officer-role-en {
+      display: block;
+      color: #21547A;
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+    .bta-officer-name {
+      color: #0C2D57;
+      font-size: clamp(20px, 2.8vw, 29px);
+      font-weight: 800;
+      margin: 10px 0 0;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .bta-officer-details {
+      margin-top: 9px;
+      color: #223B50;
+      font-family: "Anek Telugu", "Segoe UI", Arial, sans-serif;
+      font-size: clamp(14px, 1.8vw, 17px);
+      line-height: 1.5;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    .bta-officer-details p { margin: 4px 0; }
+    .bta-officer-phone a {
+      color: #0C2D57;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .bta-officer-school { font-weight: 700; color: #0C2D57; }
+    .bta-officer-location { color: #45586B; }
+    @media (max-width: 480px) {
+      .bta-leadership { padding: 12px 14px; }
+      .bta-leadership-grid { grid-template-columns: 1fr; gap: 12px; }
+      .bta-officer { padding: 14px 12px; }
+      .bta-officer-name { font-size: 23px; }
+    }
+  </style>
 </head>
+
 <body class="font-anek min-h-screen flex flex-col antialiased">
-<!-- Top Welcome / Slogan Ribbon -->
-  
-<header class="bta-header">
+  <header class="bta-header">
     <div class="bta-banner">
       <figure class="portrait portrait-phule">
         <div class="portrait-frame">
@@ -16,9 +91,9 @@
         <figcaption>మహాత్మా జ్యోతిరావు పూలే</figcaption>
       </figure>
       <div class="banner-copy">
-        <p class="banner-values"> నాణ్యమైన విద్య  • ఉపాధ్యాయ సంక్షేమం • సామాజిక న్యాయం</p>
+        <p class="banner-values">నాణ్యమైన విద్య • ఉపాధ్యాయ సంక్షేమం • సామాజిక న్యాయం</p>
         <h1>బహుజన టీచర్స్ అసోసియేషన్</h1>
-              </div>
+      </div>
       <figure class="portrait portrait-ambedkar">
         <div class="portrait-frame">
           <img src="assets/ambedkar.jpeg" alt="డా. బి.ఆర్. అంబేద్కర్" width="732" height="1000" decoding="async">
@@ -28,19 +103,46 @@
     </div>
   </header>
 
-  
-<nav class="sticky top-0 z-30 bg-[#0C2D57] text-white shadow-md">
+  <!-- NEW: Leadership name cards immediately below the banner. -->
+  <section class="bta-leadership" aria-label="అసోసియేషన్ నాయకత్వం">
+    <div class="bta-leadership-grid">
+      <article class="bta-officer">
+        <h2 class="bta-officer-role">రాష్ట్ర అధ్యక్షులు
+          <span class="bta-officer-role-en" lang="en">STATE PRESIDENT</span>
+        </h2>
+        <p class="bta-officer-name" id="president-name" lang="en">BHUPATHI RAMA RAO</p>
+        <div class="bta-officer-details" lang="en">
+          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492973690">9492973690</a></p>
+          <p class="bta-officer-school">ZPHS - VEGAVARAM</p>
+          <p class="bta-officer-location">JANGAREDDY GUDEM (M), ELURU DIST</p>
+        </div>
+      </article>
+
+      <article class="bta-officer">
+        <h2 class="bta-officer-role">ప్రధాన కార్యదర్శి
+          <span class="bta-officer-role-en" lang="en">GENERAL SECRETARY</span>
+        </h2>
+        <p class="bta-officer-name" id="secretary-name" lang="en">CHITTETI RAMESH</p>
+        <div class="bta-officer-details" lang="en">
+          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492523075">9492523075</a></p>
+          <p class="bta-officer-school">MPPS, VIDAVALURU Y/C</p>
+          <p class="bta-officer-location">VIDAVALURU (M) SPS NELLORE DIST.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <nav class="sticky top-0 z-30 bg-[#0C2D57] text-white shadow-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-14">
         <!-- Mobile Menu Button -->
         <div class="flex md:hidden">
           <button id="mobile-menu-btn" type="button" aria-label="మెనూ తెరవండి" aria-expanded="false" aria-controls="mobile-menu" class="p-2.5 rounded-lg text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-sky-300">
-            <svg class="h-6 w-6" fill="none" viewbox="0 0 24 24" stroke="currentColor">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
             </svg>
           </button>
         </div>
-
         <!-- Desktop Menu Links -->
         <div class="hidden md:flex md:items-center md:justify-center md:w-full space-x-2 lg:space-x-6">
           <a href="index.html" class="px-3 py-2 rounded-lg text-base text-white transition bg-blue-800 font-bold" aria-current="page">హోమ్</a>
@@ -52,7 +154,6 @@
         </div>
       </div>
     </div>
-
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-[#0A2344] px-4 pt-2 pb-4 space-y-1 border-t border-blue-800">
       <a href="index.html" class="block px-3 py-2.5 rounded-lg text-base text-white bg-blue-800 font-bold" aria-current="page">హోమ్</a>
@@ -64,15 +165,33 @@
     </div>
   </nav>
 
-  
-<main id="home" class="site-main"><section class="page-panel home-panel">
-<div><h2>“బోధించు – సమీకరించు – పోరాడు” స్ఫూర్తితో ముందుకు సాగుతున్న ఉపాధ్యాయ సంఘం</h2><p class="mt-4 text-lg leading-relaxed">మహాత్మా జ్యోతిరావు పూలే, మాతా సావిత్రిబాయి పూలే మరియు భారత రాజ్యాంగ నిర్మాత డా. బి.ఆర్. అంబేద్కర్ గారి ఆశయాలను ఆదర్శంగా తీసుకుని బహుజన టీచర్స్ అసోసియేషన్ స్థాపించబడింది. ప్రభుత్వ విద్యా వ్యవస్థను బలోపేతం చేయడం, బహుజన ఉపాధ్యాయుల సర్వీస్ హక్కులను కాపాడటం మరియు అణగారిన వర్గాల విద్యార్థులకు నాణ్యమైన విద్యను అందించడం మా ప్రధాన ధ్యేయం.</p>
-<div class="hero-actions"><a class="primary-cta" href="about.html">మా గురించి తెలుసుకోండి</a><a class="secondary-cta" href="membership.html">సభ్యత్వం తీసుకోండి</a></div></div>
-<aside class="home-news"><h3>తాజా వార్తలు &amp; ప్రకటనలు</h3><p>తాజా వార్తలు, ఉపాధ్యాయులకు సంబంధించిన ప్రకటనలు ఒక్కొక్కటిగా చదవండి.</p><a class="news-cta" href="latest-news.html">తాజా ప్రకటనలు చూడండి</a></aside>
-</section></main>
-<footer id="contact" class="bg-[#0C2D57] text-white border-t-4 border-sky-300">
-<div class="site-footer-content max-w-7xl mx-auto">
-  <div class="footer-links"><a href="btanews.html">హోమ్</a><a href="latest-news.html">తాజా వార్తలు &amp; ప్రకటనలు</a><a href="contact.html">సంప్రదించండి</a></div>
-  <p class="footer-copyright">© 2026 బహుజన టీచర్స్ అసోసియేషన్ (Bahujana Teachers Association). సర్వ హక్కులు ప్రత్యేకించబడినవి.</p>
-</div></footer>
-</body></html>
+  <main id="home" class="site-main">
+    <section class="page-panel home-panel">
+      <div>
+        <h2>“బోధించు – సమీకరించు – పోరాడు” స్ఫూర్తితో ముందుకు సాగుతున్న ఉపాధ్యాయ సంఘం</h2>
+        <p class="mt-4 text-lg leading-relaxed">మహాత్మా జ్యోతిరావు పూలే, మాతా సావిత్రిబాయి పూలే మరియు భారత రాజ్యాంగ నిర్మాత డా. బి.ఆర్. అంబేద్కర్ గారి ఆశయాలను ఆదర్శంగా తీసుకుని బహుజన టీచర్స్ అసోసియేషన్ స్థాపించబడింది. ప్రభుత్వ విద్యా వ్యవస్థను బలోపేతం చేయడం, బహుజన ఉపాధ్యాయుల సర్వీస్ హక్కులను కాపాడటం మరియు అణగారిన వర్గాల విద్యార్థులకు నాణ్యమైన విద్యను అందించడం మా ప్రధాన ధ్యేయం.</p>
+        <div class="hero-actions">
+          <a class="primary-cta" href="about.html">మా గురించి తెలుసుకోండి</a>
+          <a class="secondary-cta" href="membership.html">సభ్యత్వం తీసుకోండి</a>
+        </div>
+      </div>
+      <aside class="home-news">
+        <h3>తాజా వార్తలు &amp; ప్రకటనలు</h3>
+        <p>తాజా వార్తలు, ఉపాధ్యాయులకు సంబంధించిన ప్రకటనలు ఒక్కొక్కటిగా చదవండి.</p>
+        <a class="news-cta" href="latest-news.html">తాజా ప్రకటనలు చూడండి</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-[#0C2D57] text-white border-t-4 border-sky-300">
+    <div class="site-footer-content max-w-7xl mx-auto">
+      <div class="footer-links">
+        <a href="index.html">హోమ్</a>
+        <a href="latest-news.html">తాజా వార్తలు &amp; ప్రకటనలు</a>
+        <a href="contact.html">సంప్రదించండి</a>
+      </div>
+      <p class="footer-copyright">© 2026 బహుజన టీచర్స్ అసోసియేషన్ (Bahujana Teachers Association). సర్వ హక్కులు ప్రత్యేకించబడినవి.</p>
+    </div>
+  </footer>
+</body>
+</html>
