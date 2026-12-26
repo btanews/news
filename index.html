@@ -78,6 +78,89 @@
       .bta-officer { padding: 14px 12px; }
       .bta-officer-name { font-size: 23px; }
     }
+  
+    /* Desktop: matching columns for the portraits and the cards below them. */
+    .bta-home-main {
+      width: 100%;
+      max-width: none;
+      margin: 0 auto;
+      padding: clamp(18px, 2.6vw, 34px) 0 clamp(26px, 4vw, 50px);
+    }
+    .bta-overview {
+      width: min(1372px, calc(100% - 36px));
+      margin: 0 auto clamp(18px, 2.6vw, 28px);
+      padding: clamp(16px, 2.5vw, 26px);
+    }
+    .bta-overview h2 {
+      font-size: clamp(1.35rem, 2.2vw, 2rem);
+      line-height: 1.32;
+    }
+    .bta-overview p {
+      margin-top: 9px;
+      font-size: clamp(.98rem, 1.25vw, 1.12rem);
+      line-height: 1.65;
+    }
+    .bta-overview .hero-actions { margin-top: 13px; }
+    .bta-home-grid {
+      width: min(100%, 1440px);
+      margin: 0 auto;
+      padding: 0 clamp(16px, 2.5vw, 34px);
+      display: grid;
+      gap: clamp(14px, 2vw, 24px);
+      grid-template-columns: minmax(0, 1fr);
+      align-items: stretch;
+    }
+    .bta-home-grid .bta-officer,
+    .bta-home-grid .bta-centre-news {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .bta-home-grid .bta-officer {
+      margin: 0;
+      padding: clamp(17px, 2vw, 27px) clamp(12px, 1.8vw, 22px);
+      min-height: 230px;
+    }
+    .bta-home-grid .bta-centre-news {
+      border: 1px solid #B9DDEC;
+      border-top: 4px solid #0C2D57;
+      border-radius: 13px;
+      padding: clamp(18px, 2.5vw, 32px);
+      box-shadow: 0 4px 13px rgba(12,45,87,.08);
+      background: #E4F5FC;
+      gap: 12px;
+    }
+    .bta-home-grid .bta-centre-news h3 {
+      font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+      color: #0C2D57;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .bta-home-grid .bta-centre-news .news-cta { max-width: 100%; }
+    @media (min-width: 900px) {
+      .bta-banner, .bta-home-grid {
+        width: min(100%, 1440px);
+        max-width: none;
+        padding-inline: clamp(16px, 2.5vw, 34px);
+        gap: clamp(14px, 2vw, 24px);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
+      }
+      .bta-banner .portrait-phule { grid-column: 1; }
+      .bta-banner .banner-copy { grid-column: 2; }
+      .bta-banner .portrait-ambedkar { grid-column: 3; }
+      .bta-home-grid .bta-officer:first-child { grid-column: 1; }
+      .bta-home-grid .bta-centre-news { grid-column: 2; }
+      .bta-home-grid .bta-officer:last-child { grid-column: 3; }
+    }
+    @media (max-width: 899px) {
+      .bta-home-grid { max-width: 650px; }
+      .bta-home-grid .bta-officer { min-height: 0; }
+      .bta-overview { width: calc(100% - 28px); }
+    }
+
   </style>
 </head>
 
@@ -102,35 +185,6 @@
       </figure>
     </div>
   </header>
-
-  <!-- NEW: Leadership name cards immediately below the banner. -->
-  <section class="bta-leadership" aria-label="అసోసియేషన్ నాయకత్వం">
-    <div class="bta-leadership-grid">
-      <article class="bta-officer">
-        <h2 class="bta-officer-role">రాష్ట్ర అధ్యక్షులు
-          <span class="bta-officer-role-en" lang="en">STATE PRESIDENT</span>
-        </h2>
-        <p class="bta-officer-name" id="president-name" lang="en">BHUPATHI RAMA RAO</p>
-        <div class="bta-officer-details" lang="en">
-          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492973690">9492973690</a></p>
-          <p class="bta-officer-school">ZPHS - VEGAVARAM</p>
-          <p class="bta-officer-location">JANGAREDDY GUDEM (M), ELURU DIST</p>
-        </div>
-      </article>
-
-      <article class="bta-officer">
-        <h2 class="bta-officer-role">ప్రధాన కార్యదర్శి
-          <span class="bta-officer-role-en" lang="en">GENERAL SECRETARY</span>
-        </h2>
-        <p class="bta-officer-name" id="secretary-name" lang="en">CHITTETI RAMESH</p>
-        <div class="bta-officer-details" lang="en">
-          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492523075">9492523075</a></p>
-          <p class="bta-officer-school">MPPS, VIDAVALURU Y/C</p>
-          <p class="bta-officer-location">VIDAVALURU (M) SPS NELLORE DIST.</p>
-        </div>
-      </article>
-    </div>
-  </section>
 
   <nav class="sticky top-0 z-30 bg-[#0C2D57] text-white shadow-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -165,8 +219,9 @@
     </div>
   </nav>
 
-  <main id="home" class="site-main">
-    <section class="page-panel home-panel">
+  <main id="home" class="site-main bta-home-main">
+    <!-- Association overview immediately below the navigation bar. -->
+    <section class="page-panel bta-overview" aria-label="అసోసియేషన్ పరిచయం">
       <div>
         <h2>“బోధించు – సమీకరించు – పోరాడు” స్ఫూర్తితో ముందుకు సాగుతున్న ఉపాధ్యాయ సంఘం</h2>
         <p class="mt-4 text-lg leading-relaxed">మహాత్మా జ్యోతిరావు పూలే, మాతా సావిత్రిబాయి పూలే మరియు భారత రాజ్యాంగ నిర్మాత డా. బి.ఆర్. అంబేద్కర్ గారి ఆశయాలను ఆదర్శంగా తీసుకుని బహుజన టీచర్స్ అసోసియేషన్ స్థాపించబడింది. ప్రభుత్వ విద్యా వ్యవస్థను బలోపేతం చేయడం, బహుజన ఉపాధ్యాయుల సర్వీస్ హక్కులను కాపాడటం మరియు అణగారిన వర్గాల విద్యార్థులకు నాణ్యమైన విద్యను అందించడం మా ప్రధాన ధ్యేయం.</p>
@@ -175,11 +230,37 @@
           <a class="secondary-cta" href="membership.html">సభ్యత్వం తీసుకోండి</a>
         </div>
       </div>
-      <aside class="home-news">
+    </section>
+
+    <!-- Aligned with the portraits: Phule | Latest news | Ambedkar. -->
+    <section class="bta-home-grid" aria-label="అసోసియేషన్ నాయకత్వం మరియు తాజా వార్తలు">
+      <article class="bta-officer">
+        <h2 class="bta-officer-role">రాష్ట్ర అధ్యక్షులు
+          <span class="bta-officer-role-en" lang="en">STATE PRESIDENT</span>
+        </h2>
+        <p class="bta-officer-name" id="president-name" lang="en">BHUPATHI RAMA RAO</p>
+        <div class="bta-officer-details" lang="en">
+          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492973690">9492973690</a></p>
+          <p class="bta-officer-school">ZPHS - VEGAVARAM</p>
+          <p class="bta-officer-location">JANGAREDDY GUDEM (M), ELURU DIST</p>
+        </div>
+      </article>
+      <aside class="home-news bta-centre-news">
         <h3>తాజా వార్తలు &amp; ప్రకటనలు</h3>
         <p>తాజా వార్తలు, ఉపాధ్యాయులకు సంబంధించిన ప్రకటనలు ఒక్కొక్కటిగా చదవండి.</p>
         <a class="news-cta" href="latest-news.html">తాజా ప్రకటనలు చూడండి</a>
       </aside>
+      <article class="bta-officer">
+        <h2 class="bta-officer-role">ప్రధాన కార్యదర్శి
+          <span class="bta-officer-role-en" lang="en">GENERAL SECRETARY</span>
+        </h2>
+        <p class="bta-officer-name" id="secretary-name" lang="en">CHITTETI RAMESH</p>
+        <div class="bta-officer-details" lang="en">
+          <p class="bta-officer-phone">CELL NO: <a href="tel:+919492523075">9492523075</a></p>
+          <p class="bta-officer-school">MPPS, VIDAVALURU Y/C</p>
+          <p class="bta-officer-location">VIDAVALURU (M) SPS NELLORE DIST.</p>
+        </div>
+      </article>
     </section>
   </main>
 
