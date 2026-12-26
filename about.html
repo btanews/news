@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0C2D57"><title>మా గురించి | బహుజన టీచర్స్ అసోసియేషన్</title>
+<link rel="stylesheet" href="style.css">
+<script src="common.js" defer></script>
+</head>
+<body class="font-anek min-h-screen flex flex-col antialiased">
+<!-- Top Welcome / Slogan Ribbon -->
+  
+<header class="bta-header">
+    <div class="bta-banner">
+      <figure class="portrait portrait-phule">
+        <div class="portrait-frame">
+          <img src="assets/phule.png" alt="మహాత్మా జ్యోతిరావు పూలే" width="233" height="300" decoding="async">
+        </div>
+        <figcaption>మహాత్మా జ్యోతిరావు పూలే</figcaption>
+      </figure>
+      <div class="banner-copy">
+        <p class="banner-values">సామాజిక న్యాయం • నాణ్యమైన విద్య • ఉపాధ్యాయ సంక్షేమం</p>
+        <h1>బహుజన టీచర్స్ అసోసియేషన్</h1>
+        <p class="banner-subtitle">ఉపాధ్యాయుల హక్కుల పరిరక్షణ మరియు బహుజన విద్యాభివృద్ధికి అంకితమైన ప్రజాస్వామ్య వేదిక</p>
+      </div>
+      <figure class="portrait portrait-ambedkar">
+        <div class="portrait-frame">
+          <img src="assets/ambedkar.jpg" alt="డా. బి.ఆర్. అంబేద్కర్" width="732" height="1000" decoding="async">
+        </div>
+        <figcaption>డా. బి.ఆర్. అంబేద్కర్</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  
+<nav class="sticky top-0 z-30 bg-[#0C2D57] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-14">
+        <!-- Mobile Menu Button -->
+        <div class="flex md:hidden">
+          <button id="mobile-menu-btn" type="button" aria-label="మెనూ తెరవండి" aria-expanded="false" aria-controls="mobile-menu" class="p-2.5 rounded-lg text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-sky-300">
+            <svg class="h-6 w-6" fill="none" viewbox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop Menu Links -->
+        <div class="hidden md:flex md:items-center md:justify-center md:w-full space-x-2 lg:space-x-6">
+          <a href="btanews.html" class="px-3 py-2 rounded-lg text-base text-white transition font-regular hover:bg-blue-800">హోమ్</a>
+          <a href="about.html" class="px-3 py-2 rounded-lg text-base hover:bg-blue-800 transition bg-blue-800 font-bold" aria-current="page">మా గురించి</a>
+          <a href="objectives.html" class="px-3 py-2 rounded-lg text-base hover:bg-blue-800 transition font-regular">లక్ష్యాలు &amp; ఆశయాలు</a>
+          <a href="programs.html" class="px-3 py-2 rounded-lg text-base hover:bg-blue-800 transition font-regular">కార్యక్రమాలు &amp; ప్రకటనలు</a>
+          <a href="membership.html" class="px-3 py-2 rounded-lg text-base hover:bg-blue-800 transition font-regular">సభ్యత్వ నమోదు</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg text-base hover:bg-blue-800 transition font-regular">సంప్రదించండి</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#0A2344] px-4 pt-2 pb-4 space-y-1 border-t border-blue-800">
+      <a href="btanews.html" class="block px-3 py-2.5 rounded-lg text-base text-white font-regular hover:bg-blue-800">హోమ్</a>
+      <a href="about.html" class="block px-3 py-2.5 rounded-lg text-base hover:bg-blue-800 text-white bg-blue-800 font-bold" aria-current="page">మా గురించి</a>
+      <a href="objectives.html" class="block px-3 py-2.5 rounded-lg text-base hover:bg-blue-800 text-white font-regular">లక్ష్యాలు &amp; ఆశయాలు</a>
+      <a href="programs.html" class="block px-3 py-2.5 rounded-lg text-base hover:bg-blue-800 text-white font-regular">కార్యక్రమాలు &amp; ప్రకటనలు</a>
+      <a href="membership.html" class="block px-3 py-2.5 rounded-lg text-base hover:bg-blue-800 text-white font-regular">సభ్యత్వ నమోదు</a>
+      <a href="contact.html" class="block px-3 py-2.5 rounded-lg text-base hover:bg-blue-800 text-white font-regular">సంప్రదించండి</a>
+    </div>
+  </nav>
+
+  
+<main id="home" class="site-main"><div class="page-header"><h2 class="text-2xl font-extrabold text-[#0C2D57]">మా గురించి</h2></div><section id="about" class="bg-white/90 backdrop-blur-sm rounded-2xl shadow-lg border border-white p-6 sm:p-8 lg:p-10">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+        <div class="lg:col-span-2 space-y-4">
+          <span class="inline-block bg-[#87CEEB]/50 text-[#0C2D57] text-sm font-bold px-3.5 py-1 rounded-full">
+            స్వాగతం • బహుజన విద్యా ఉద్యమం
+          </span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0C2D57] leading-snug">
+            “బోధించు – సమీకరించు – పోరాడు” స్ఫూర్తితో ముందుకు సాగుతున్న ఉపాధ్యాయ సంఘం
+          </h2>
+          <p class="text-base sm:text-lg font-regular text-slate-800 leading-relaxed">
+            మహాత్మా జ్యోతిరావు పూలే, మాతా సావిత్రిబాయి పూలే మరియు భారత రాజ్యాంగ నిర్మాత డా. బి.ఆర్. అంబేద్కర్ గారి ఆశయాలను ఆదర్శంగా తీసుకుని <strong class="font-bold text-[#0C2D57]">బహుజన టీచర్స్ అసోసియేషన్</strong> స్థాపించబడింది. ప్రభుత్వ విద్యా వ్యవస్థను బలోపేతం చేయడం, బహుజన ఉపాధ్యాయుల సర్వీస్ హక్కులను కాపాడటం మరియు అణగారిన వర్గాల విద్యార్థులకు నాణ్యమైన విద్యను అందించడం మా ప్రధాన ధ్యేయం.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="membership.html" class="px-6 py-3 rounded-xl bg-[#0C2D57] hover:bg-blue-900 text-white font-bold text-base shadow transition">
+              సభ్యత్వం తీసుకోండి
+            </a>
+            <a href="latest-news.html" class="px-6 py-3 rounded-xl bg-[#87CEEB] hover:bg-sky-400 text-[#0C2D57] font-bold text-base shadow-sm transition">
+              తాజా ప్రకటనలు చూడండి
+            </a>
+          </div>
+        </div>
+
+        <!-- Ideological Quote Box -->
+        <div class="bg-[#0C2D57] text-white rounded-2xl p-6 shadow-md flex flex-col justify-between space-y-4">
+          <div>
+            <h3 class="text-xl font-extrabold text-[#87CEEB] mb-2">మహానీయుల సందేశం</h3>
+            <blockquote class="text-base sm:text-lg font-regular italic leading-relaxed text-sky-50">
+              “విద్య లేకపోవడం వల్ల మతి పోయింది; మతి లేకపోవడం వల్ల నీతి పోయింది; నీతి లేకపోవడం వల్ల గతి పోయింది; గతి లేకపోవడం వల్ల ధనం పోయింది; ధనం లేకపోవడం వల్ల శూద్రులు అధోగతి పాలయ్యారు. ఇంతటి అనర్థానికి కారణం అవిద్య ఒక్కటే!”
+            </blockquote>
+          </div>
+          <div class="border-t border-sky-400/30 pt-3">
+            <p class="text-sm font-bold text-[#87CEEB]">— మహాత్మా జ్యోతిరావు పూలే</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </main>
+<footer id="contact" class="bg-[#0C2D57] text-white border-t-4 border-sky-300">
+<div class="site-footer-content max-w-7xl mx-auto">
+  <div class="footer-links"><a href="btanews.html">హోమ్</a><a href="latest-news.html">తాజా వార్తలు &amp; ప్రకటనలు</a><a href="contact.html">సంప్రదించండి</a></div>
+  <p class="footer-copyright">© 2026 బహుజన టీచర్స్ అసోసియేషన్ (Bahujana Teachers Association). సర్వ హక్కులు ప్రత్యేకించబడినవి.</p>
+</div></footer>
+</body></html>
