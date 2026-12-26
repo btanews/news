@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>బహుజన టీచర్స్ అసోసియేషన్ | Bahujana Teachers Association</title>
+
+  <!-- Google Fonts: Anek Telugu (Light 300, Regular 400, Bold 700, ExtraBold/Thick 800) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@300;400;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Font & Color Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            anek: ['"Anek Telugu"', 'sans-serif'],
+          },
+          colors: {
+            primarySky: '#87CEEB',
+            deepBlue: '#0C2D57',
+            royalBlue: '#1D4ED8',
+            softSky: '#E0F4FC',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="font-anek bg-[#87CEEB] text-slate-900 min-h-screen flex flex-col antialiased selection:bg-deepBlue selection:text-white">
+
+  <!-- Top Welcome / Slogan Ribbon -->
+  <div class="bg-[#0C2D57] text-white py-2 px-4 text-center text-sm sm:text-base font-light tracking-wide">
+    <span>“విద్య ద్వారా వికాసం – సమసమాజ స్థాపన” &nbsp;|&nbsp; జై భీమ్ • జై పూలే • జై సావిత్రిబాయి</span>
+  </div>
+
+  <!-- Main Header Section with Phule on Left, Heading in Center, Ambedkar on Right -->
+  <header class="w-full bg-gradient-to-b from-[#6EC4E8] via-[#87CEEB] to-[#9AD7F0] border-b-2 border-[#0C2D57]/20 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <!-- Left Side: Mahatma Jyotirao Phule Portrait -->
+        <div class="flex flex-col items-center shrink-0 group">
+          <div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full p-1.5 bg-gradient-to-tr from-[#0C2D57] via-blue-600 to-white shadow-lg transition-transform duration-300 group-hover:scale-105">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Jyotirao_Phule.jpg/440px-Jyotirao_Phule.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/300x300/0C2D57/FFFFFF?text=జ్యోతిరావు+పూలే';"
+              alt="మహాత్మా జ్యోతిరావు పూలే"
+              class="w-full h-full object-cover object-top rounded-full border-2 border-white bg-white"
+            />
+          </div>
+          <span class="mt-2 text-xs sm:text-sm font-bold text-[#0C2D57] bg-white/80 px-3 py-0.5 rounded-full shadow-sm">
+            మహాత్మా జ్యోతిరావు పూలే
+          </span>
+        </div>
+
+        <!-- Center: Main Heading & Subtitle -->
+        <div class="text-center flex-1 px-2">
+          <p class="text-xs sm:text-sm md:text-base font-bold uppercase tracking-widest text-[#0C2D57] mb-1">
+            సామాజిక న్యాయం • నాణ్యమైన విద్య • ఉపాధ్యాయ సంక్షేమం
+          </p>
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#0C2D57] leading-tight drop-shadow-sm">
+            బహుజన టీచర్స్ అసోసియేషన్
+          </h1>
+          <p class="mt-2 text-base sm:text-lg md:text-xl font-light text-slate-900 max-w-2xl mx-auto">
+            ఉపాధ్యాయుల హక్కుల పరిరక్షణ మరియు బహుజన విద్యాభివృద్ధికి అంకితమైన ప్రజాస్వామ్య వేదిక
+          </p>
+        </div>
+
+        <!-- Right Side: Dr. B.R. Ambedkar Portrait -->
+        <div class="flex flex-col items-center shrink-0 group">
+          <div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full p-1.5 bg-gradient-to-tr from-[#0C2D57] via-blue-600 to-white shadow-lg transition-transform duration-300 group-hover:scale-105">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Dr._Bhimrao_Ambedkar.jpg/440px-Dr._Bhimrao_Ambedkar.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/300x300/0C2D57/FFFFFF?text=డా.+బి.ఆర్.+అంబేద్కర్';"
+              alt="డా. బి.ఆర్. అంబేద్కర్"
+              class="w-full h-full object-cover object-top rounded-full border-2 border-white bg-white"
+            />
+          </div>
+          <span class="mt-2 text-xs sm:text-sm font-bold text-[#0C2D57] bg-white/80 px-3 py-0.5 rounded-full shadow-sm">
+            డా. బి.ఆర్. అంబేద్కర్
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="sticky top-0 z-30 bg-[#0C2D57] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-14">
+        <!-- Mobile Menu Button -->
+        <div class="flex md:hidden">
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="మెనూ తెరవండి"
+            class="p-2.5 rounded-lg text-white hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-sky-300"
+          >
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop Menu Links -->
+        <div class="hidden md:flex md:items-center md:justify-center md:w-full space-x-2 lg:space-x-6">
+          <a href="#home" class="px-3 py-2 rounded-lg text-base font-bold bg-blue-800 text-white transition">హోమ్</a>
+          <a href="#about" class="px-3 py-2 rounded-lg text-base font-light hover:bg-blue-800 transition">మా గురించి</a>
+          <a href="#objectives" class="px-3 py-2 rounded-lg text-base font-light hover:bg-blue-800 transition">లక్ష్యాలు & ఆశయాలు</a>
+          <a href="#programs" class="px-3 py-2 rounded-lg text-base font-light hover:bg-blue-800 transition">కార్యక్రమాలు & ప్రకటనలు</a>
+          <a href="#membership" class="px-3 py-2 rounded-lg text-base font-light hover:bg-blue-800 transition">సభ్యత్వ నమోదు</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg text-base font-light hover:bg-blue-800 transition">సంప్రదించండి</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#0A2344] px-4 pt-2 pb-4 space-y-1 border-t border-blue-800">
+      <a href="#home" class="block px-3 py-2.5 rounded-lg text-base font-bold bg-blue-800 text-white">హోమ్</a>
+      <a href="#about" class="block px-3 py-2.5 rounded-lg text-base font-light hover:bg-blue-800 text-white">మా గురించి</a>
+      <a href="#objectives" class="block px-3 py-2.5 rounded-lg text-base font-light hover:bg-blue-800 text-white">లక్ష్యాలు & ఆశయాలు</a>
+      <a href="#programs" class="block px-3 py-2.5 rounded-lg text-base font-light hover:bg-blue-800 text-white">కార్యక్రమాలు & ప్రకటనలు</a>
+      <a href="#membership" class="block px-3 py-2.5 rounded-lg text-base font-light hover:bg-blue-800 text-white">సభ్యత్వ నమోదు</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-light hover:bg-blue-800 text-white">సంప్రదించండి</a>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main id="home" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-10">
+
+    <!-- Hero / Welcome Banner Card -->
+    <section id="about" class="bg-white/90 backdrop-blur-sm rounded-2xl shadow-lg border border-white p-6 sm:p-8 lg:p-10">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+        <div class="lg:col-span-2 space-y-4">
+          <span class="inline-block bg-[#87CEEB]/50 text-[#0C2D57] text-sm font-bold px-3.5 py-1 rounded-full">
+            స్వాగతం • బహుజన విద్యా ఉద్యమం
+          </span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0C2D57] leading-snug">
+            “బోధించు – సమీకరించు – పోరాడు” స్ఫూర్తితో ముందుకు సాగుతున్న ఉపాధ్యాయ సంఘం
+          </h2>
+          <p class="text-base sm:text-lg font-light text-slate-800 leading-relaxed">
+            మహాత్మా జ్యోతిరావు పూలే, మాతా సావిత్రిబాయి పూలే మరియు భారత రాజ్యాంగ నిర్మాత డా. బి.ఆర్. అంబేద్కర్ గారి ఆశయాలను ఆదర్శంగా తీసుకుని <strong class="font-bold text-[#0C2D57]">బహుజన టీచర్స్ అసోసియేషన్</strong> స్థాపించబడింది. ప్రభుత్వ విద్యా వ్యవస్థను బలోపేతం చేయడం, బహుజన ఉపాధ్యాయుల సర్వీస్ హక్కులను కాపాడటం మరియు అణగారిన వర్గాల విద్యార్థులకు నాణ్యమైన విద్యను అందించడం మా ప్రధాన ధ్యేయం.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="#membership" class="px-6 py-3 rounded-xl bg-[#0C2D57] hover:bg-blue-900 text-white font-bold text-base shadow transition">
+              సభ్యత్వం తీసుకోండి
+            </a>
+            <a href="#programs" class="px-6 py-3 rounded-xl bg-[#87CEEB] hover:bg-sky-400 text-[#0C2D57] font-bold text-base shadow-sm transition">
+              తాజా ప్రకటనలు చూడండి
+            </a>
+          </div>
+        </div>
+
+        <!-- Ideological Quote Box -->
+        <div class="bg-[#0C2D57] text-white rounded-2xl p-6 shadow-md flex flex-col justify-between space-y-4">
+          <div>
+            <h3 class="text-xl font-extrabold text-[#87CEEB] mb-2">మహానీయుల సందేశం</h3>
+            <blockquote class="text-base sm:text-lg font-light italic leading-relaxed text-sky-50">
+              “విద్య లేకపోవడం వల్ల మతి పోయింది; మతి లేకపోవడం వల్ల నీతి పోయింది; నీతి లేకపోవడం వల్ల గతి పోయింది; గతి లేకపోవడం వల్ల ధనం పోయింది; ధనం లేకపోవడం వల్ల శూద్రులు అధోగతి పాలయ్యారు. ఇంతటి అనర్థానికి కారణం అవిద్య ఒక్కటే!”
+            </blockquote>
+          </div>
+          <div class="border-t border-sky-400/30 pt-3">
+            <p class="text-sm font-bold text-[#87CEEB]">— మహాత్మా జ్యోతిరావు పూలే</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Objectives & Core Pillars Section -->
+    <section id="objectives" class="space-y-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0C2D57]">మా ప్రధాన లక్ష్యాలు & ఆశయాలు</h2>
+        <p class="text-base sm:text-lg font-light text-slate-900 mt-1">
+          ఉపాధ్యాయ సంక్షేమం మరియు సామాజిక న్యాయం కోసం మా అసోసియేషన్ నిరంతరం కృషి చేస్తోంది.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Card 1 -->
+        <div class="bg-white/90 rounded-2xl p-6 shadow-md border border-white hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-[#87CEEB] text-[#0C2D57] flex items-center justify-center font-extrabold text-2xl mb-4">
+            01
+          </div>
+          <h3 class="text-xl font-bold text-[#0C2D57] mb-2">ప్రభుత్వ విద్య పరిరక్షణ</h3>
+          <p class="text-base font-light text-slate-700 leading-relaxed">
+            ప్రభుత్వ పాఠశాలల్లో మౌలిక సదుపాయాల కల్పన, ఖాళీగా ఉన్న ఉపాధ్యాయ పోస్టుల భర్తీ మరియు నాణ్యమైన విద్య కోసం కృషి.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white/90 rounded-2xl p-6 shadow-md border border-white hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-[#87CEEB] text-[#0C2D57] flex items-center justify-center font-extrabold text-2xl mb-4">
+            02
+          </div>
+          <h3 class="text-xl font-bold text-[#0C2D57] mb-2">ఉపాధ్యాయ హక్కుల సాధన</h3>
+          <p class="text-base font-light text-slate-700 leading-relaxed">
+            పదోన్నతులు, బదిలీలలో పారదర్శకత, పాత పెన్షన్ విధానం (OPS) పునరుద్ధరణ మరియు ఉపాధ్యాయుల ఆత్మగౌరవ పరిరక్షణ.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white/90 rounded-2xl p-6 shadow-md border border-white hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-[#87CEEB] text-[#0C2D57] flex items-center justify-center font-extrabold text-2xl mb-4">
+            03
+          </div>
+          <h3 class="text-xl font-bold text-[#0C2D57] mb-2">రాజ్యాంగ రిజర్వేషన్ల రక్షణ</h3>
+          <p class="text-base font-light text-slate-700 leading-relaxed">
+            ఉద్యోగ నియామకాలు మరియు పదోన్నతులలో ఎస్సీ, ఎస్టీ, బీసీ, మైనారిటీ ఉపాధ్యాయుల రాజ్యాంగబద్ధ హక్కుల అమలుకు పోరాటం.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white/90 rounded-2xl p-6 shadow-md border border-white hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-[#87CEEB] text-[#0C2D57] flex items-center justify-center font-extrabold text-2xl mb-4">
+            04
+          </div>
+          <h3 class="text-xl font-bold text-[#0C2D57] mb-2">బహుజన విద్యార్థుల ప్రోత్సాహం</h3>
+          <p class="text-base font-light text-slate-700 leading-relaxed">
+            పేద విద్యార్థులకు ఉచిత స్టడీ మెటీరియల్, ప్రతిభా పురస్కారాలు మరియు పోటీ పరీక్షలకు ప్రత్యేక మార్గదర్శక శిబిరాలు.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcements & Membership Form Split Section -->
+    <section id="programs" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- Left: Upcoming Programs & Circulars (7 cols) -->
+      <div class="lg:col-span-7 bg-white/90 rounded-2xl p-6 sm:p-8 shadow-lg border border-white space-y-5">
+        <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+          <h2 class="text-2xl font-extrabold text-[#0C2D57]">తాజా ప్రకటనలు & కార్యక్రమాలు</h2>
+          <span class="text-xs font-bold bg-blue-100 text-[#0C2D57] px-3 py-1 rounded-full">2026–27</span>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Notice Item 1 -->
+          <div class="p-4 rounded-xl bg-sky-50 border-l-4 border-[#0C2D57] hover:bg-sky-100/70 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold text-blue-800 uppercase">రాష్ట్ర స్థాయి సదస్సు</span>
+              <span class="text-xs font-light text-slate-600">జనవరి 3, 2027</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0C2D57]">సావిత్రిబాయి పూలే జయంతి – మహిళా ఉపాధ్యాయ దినోత్సవ వేడుకలు</h3>
+            <p class="text-sm sm:text-base font-light text-slate-700 mt-1">
+              భారతదేశ తొలి మహిళా ఉపాధ్యాయురాలు మాతా సావిత్రిబాయి పూలే జయంతి సందర్భంగా ఉత్తమ ఉపాధ్యాయులకు సన్మాన కార్యక్రమం నిర్వహించబడును.
+            </p>
+          </div>
+
+          <!-- Notice Item 2 -->
+          <div class="p-4 rounded-xl bg-sky-50 border-l-4 border-blue-600 hover:bg-sky-100/70 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold text-blue-800 uppercase">ఉపాధ్యాయ శిక్షణ</span>
+              <span class="text-xs font-light text-slate-600">జనవరి 18, 2027</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0C2D57]">డిజిటల్ బోధనా పద్ధతులు & విద్యా హక్కు చట్టంపై వర్క్‌షాప్</h3>
+            <p class="text-sm sm:text-base font-light text-slate-700 mt-1">
+              ప్రభుత్వ పాఠశాలల ఉపాధ్యాయుల కోసం ఆధునిక సాంకేతిక బోధనా నైపుణ్యాలపై ప్రత్యేక అవగాహన సదస్సు.
+            </p>
+          </div>
+
+          <!-- Notice Item 3 -->
+          <div class="p-4 rounded-xl bg-sky-50 border-l-4 border-sky-600 hover:bg-sky-100/70 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold text-blue-800 uppercase">సభ్యత్వ డ్రైవ్</span>
+              <span class="text-xs font-light text-slate-600">ప్రస్తుతం కొనసాగుతోంది</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#0C2D57]">2026–27 నూతన సభ్యత్వ నమోదు ప్రారంభం</h3>
+            <p class="text-sm sm:text-base font-light text-slate-700 mt-1">
+              అన్ని జిల్లాలలోని ప్రభుత్వ, ఎయిడెడ్ మరియు గురుకుల ఉపాధ్యాయులు ఆన్‌లైన్ ద్వారా తమ సభ్యత్వాన్ని నమోదు చేసుకోవచ్చు.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Quick Membership Registration Form (5 cols) -->
+      <div id="membership" class="lg:col-span-5 bg-white/95 rounded-2xl p-6 sm:p-8 shadow-lg border border-white">
+        <h2 class="text-2xl font-extrabold text-[#0C2D57] mb-1">ఉపాధ్యాయ సభ్యత్వ నమోదు</h2>
+        <p class="text-sm font-light text-slate-600 mb-5">
+          బహుజన టీచర్స్ అసోసియేషన్‌లో చేరడానికి క్రింది వివరాలను నమోదు చేయండి.
+        </p>
+
+        <form id="memberForm" class="space-y-4">
+          <div>
+            <label for="teacherName" class="block text-sm font-bold text-[#0C2D57] mb-1">ఉపాధ్యాయుని పూర్తి పేరు *</label>
+            <input
+              type="text"
+              id="teacherName"
+              required
+              placeholder="ఉదా: కె. రమేష్ కుమార్"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-sky-50/40 font-light focus:outline-none focus:ring-2 focus:ring-[#0C2D57]"
+            />
+          </div>
+
+          <div>
+            <label for="designation" class="block text-sm font-bold text-[#0C2D57] mb-1">హోదా (Designation) *</label>
+            <select
+              id="designation"
+              required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-sky-50/40 font-light focus:outline-none focus:ring-2 focus:ring-[#0C2D57]"
+            >
+              <option value="">ఎంచుకోండి...</option>
+              <option value="SGT">SGT (సెకండరీ గ్రేడ్ టీచర్)</option>
+              <option value="SA">SA (స్కూల్ అసిస్టెంట్)</option>
+              <option value="HM">HM (ప్రధానోపాధ్యాయులు)</option>
+              <option value="JL">JL / PGT / TGT (గురుకుల / జూనియర్ లెక్చరర్)</option>
+              <option value="Other">ఇతర విద్యా సిబ్బంది</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="district" class="block text-sm font-bold text-[#0C2D57] mb-1">జిల్లా *</label>
+              <input
+                type="text"
+                id="district"
+                required
+                placeholder="మీ జిల్లా పేరు"
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-sky-50/40 font-light focus:outline-none focus:ring-2 focus:ring-[#0C2D57]"
+              />
+            </div>
+
+            <div>
+              <label for="phone" class="block text-sm font-bold text-[#0C2D57] mb-1">మొబైల్ నంబర్ *</label>
+              <input
+                type="tel"
+                id="phone"
+                required
+                pattern="[0-9]{10}"
+                placeholder="10 అంకెల నంబర్"
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-sky-50/40 font-light focus:outline-none focus:ring-2 focus:ring-[#0C2D57]"
+              />
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3 px-5 rounded-xl bg-[#0C2D57] hover:bg-blue-900 text-white font-bold text-base shadow-md transition cursor-pointer"
+          >
+            సభ్యత్వ దరఖాస్తు సమర్పించండి
+          </button>
+        </form>
+
+        <!-- Custom Confirmation Message Box (Replaces alert) -->
+        <div id="formFeedback" class="hidden mt-4 p-4 rounded-xl bg-green-100 border border-green-400 text-green-900 text-sm font-bold"></div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer id="contact" class="bg-[#0C2D57] text-white mt-12 border-t-4 border-sky-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+          <h3 class="text-xl font-extrabold text-[#87CEEB]">బహుజన టీచర్స్ అసోసియేషన్</h3>
+          <p class="text-sm font-light text-sky-100 mt-2 leading-relaxed">
+            పూలే – అంబేద్కర్ ఆశయ సాధన కోసం పనిచేస్తున్న ఉపాధ్యాయుల ఐక్య వేదిక. సమాన విద్యావకాశాలే మా అంతిమ లక్ష్యం.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-bold text-[#87CEEB] mb-2">ముఖ్యమైన లింకులు</h4>
+          <ul class="space-y-1.5 text-sm font-light text-sky-100">
+            <li><a href="#about" class="hover:text-white transition">• అసోసియేషన్ పరిచయం</a></li>
+            <li><a href="#objectives" class="hover:text-white transition">• నియమావళి & లక్ష్యాలు</a></li>
+            <li><a href="#programs" class="hover:text-white transition">• రాష్ట్ర కార్యవర్గ ప్రకటనలు</a></li>
+            <li><a href="#membership" class="hover:text-white transition">• ఆన్‌లైన్ సభ్యత్వ నమోదు</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-bold text-[#87CEEB] mb-2">సంప్రదించండి</h4>
+          <p class="text-sm font-light text-sky-100">రాష్ట్ర ప్రధాన కార్యాలయం, అంబేద్కర్ భవన్ రోడ్</p>
+          <p class="text-sm font-light text-sky-100 mt-1">ఇమెయిల్: <span class="font-bold">info@bahujanateachers.org</span></p>
+          <p class="text-sm font-light text-sky-100 mt-1">హెల్ప్‌లైన్: <span class="font-bold">+91 98480 12345</span></p>
+        </div>
+      </div>
+
+      <div class="border-t border-sky-400/20 mt-6 pt-5 text-center text-xs sm:text-sm font-light text-sky-200">
+        © 2026 బహుజన టీచర్స్ అసోసియేషన్ (Bahujana Teachers Association). సర్వ హక్కులు ప్రత్యేకించబడినవి.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts for Mobile Menu & Form Submission -->
+  <script>
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Membership Form Submission Handler
+    const memberForm = document.getElementById('memberForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    memberForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('teacherName').value.trim();
+      const district = document.getElementById('district').value.trim();
+
+      formFeedback.textContent = `ధన్యవాదాలు ${name} గారు! (${district} జిల్లా) — మీ సభ్యత్వ దరఖాస్తు విజయవంతంగా నమోదు చేయబడింది. జై భీమ్!`;
+      formFeedback.classList.remove('hidden');
+      memberForm.reset();
+    });
+  </script>
+</body>
+</html>
