@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>వార్తల ఎడిటర్ | బహుజన టీచర్స్ అసోసియేషన్</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../news-data.js" defer></script>
+<script src="news-editor.js" defer></script>
+</head>
+<body class="font-anek">
+<div class="bg-[#0C2D57] text-white py-3 px-4 text-center font-bold">బహుజన టీచర్స్ అసోసియేషన్</div>
+<main class="site-main">
+<section class="page-panel membership-panel">
+<h2>వార్తల ఎడిటర్</h2>
+<p>కొత్త వార్తను నమోదు చేయండి. సేవ్ చేసిన తర్వాత <strong>news-data.js</strong> డౌన్‌లోడ్ చేసి మీ వెబ్‌సైట్‌లోని పాత ఫైల్ స్థానంలో ఉంచండి. ఈ ఎడిటర్ నేరుగా వెబ్‌సైట్‌లో ప్రచురించదు.</p>
+<form id="editForm" class="editor-fields mt-4">
+<label>వార్త శీర్షిక <input id="title" required maxlength="300" placeholder="వార్త శీర్షిక"></label>
+<label>తేదీ <input id="date" placeholder="ఉదా: 26 డిసెంబరు 2026"></label>
+<label>వర్గం <input id="category" placeholder="ఉదా: విద్యాశాఖ / ఉపాధ్యాయులు"></label>
+<label>వార్త వివరాలు <textarea id="bodyText" required placeholder="వార్త వివరాలను ఇక్కడ నమోదు చేయండి"></textarea></label>
+<label>చిత్రం (ఐచ్ఛికం) <input id="image" placeholder="assets/photo.jpg లేదా https://…"></label>
+<label>మూల సమాచారం లింక్ (ఐచ్ఛికం) <input id="source" type="url" placeholder="https://…"></label>
+<div class="editor-actions"><button id="saveItem" class="primary-cta" type="submit">కొత్త వార్తను జోడించండి</button><button class="secondary-cta" type="button" id="cancelEdit" hidden>రద్దు చేయండి</button></div>
+</form>
+<p class="editor-alert" id="editorStatus" role="status" aria-live="polite"></p>
+<div class="mt-6"><h3 class="text-xl font-bold text-[#0C2D57]">వార్తల జాబితా</h3><div id="editorList" class="editor-list"></div></div>
+<div class="editor-actions"><button type="button" id="downloadData" class="news-cta">news-data.js డౌన్‌లోడ్</button><a href="../latest-news.html" class="secondary-cta">వార్తల పేజీ చూడండి</a></div>
+</section>
+</main>
+</body></html>
